@@ -6,7 +6,7 @@ export default function Footer() {
     <div className="w-full p-10 bg-primary text-primary-foreground">
       <p>{business.name}</p>
       {/* TODO: If restaurant has more than one location, make a dropdown to choose your location. If a location isn't selected, hide the address. */}
-      <p>{business.business_address[0].formatted_address}</p>
+      <p>{business.business_addresses[0].location_address.formatted_address}</p>
     </div>
   );
 }
