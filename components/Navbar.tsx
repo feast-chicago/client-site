@@ -25,7 +25,7 @@ export default function Navbar() {
     is_shop_page_enabled,
     is_catering_enabled,
   } = business.settings;
-  const { location_type } = business;
+  const { locations } = business;
 
   const NavbarLinks = [
     { name: "Home", href: "/", enabled: true },
@@ -67,7 +67,7 @@ export default function Navbar() {
         <span
           className={`${linksAlignment === "center" ? "w-1/3" : "ml-auto"} flex justify-end items-center gap-0.5`}
         >
-          {location_type === "multi-unit" && (
+          {locations.length > 1 && (
             <Button variant="link" className="flex items-center text-xs">
               <MapPin />
               <span>Find a location</span>
