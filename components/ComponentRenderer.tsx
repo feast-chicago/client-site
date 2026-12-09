@@ -1,16 +1,6 @@
-import { Business, PageComponent } from "@/schema";
-import { ButtonBlock, DividerBlock, HeaderBlock, ImageBlock, SocialBlock, TextBlock } from "./Blocks";
-
-const SECTION_MAP: Partial<
-  Record<PageComponent["type"], React.ComponentType<any>>
-> = {
-  button: ButtonBlock,
-  divider: DividerBlock,
-  header: HeaderBlock,
-  image: ImageBlock,
-  social: SocialBlock,
-  text: TextBlock,
-};
+import { Business } from "@/types/business";
+import { PageComponent } from "@/types/layout";
+import { Block } from "./Blocks";
 
 export function ComponentRenderer({
   business,
@@ -21,18 +11,13 @@ export function ComponentRenderer({
 }) {
   return (
     <>
-      {layout.map((component) => {
-        const Section = SECTION_MAP[component.type];
-        if (!Section) return null;
-        return (
-          <Section
-            key={component.id}
-            props={component.props}
-            business={business}
-            theme={business.theme}
-          />
-        );
-      })}
+      {layout.map((component) => (
+        <Block
+          key={component.id}
+          component={component}
+          theme={business.theme}
+        />
+      ))}
     </>
   );
 }

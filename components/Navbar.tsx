@@ -13,8 +13,8 @@ export default function Navbar() {
   const { isSignedIn } = useUser();
 
   // TODO: Turn these variables into configurable settings.
-  let linkGap = "gap-5";
-  let linksAlignment = "center";
+  const linkGap = "gap-5";
+  const linksAlignment = "center";
 
   const {
     is_menu_page_enabled,

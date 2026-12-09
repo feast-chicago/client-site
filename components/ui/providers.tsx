@@ -1,7 +1,7 @@
 "use client";
 
 import BusinessContextProvider from "@/contexts/business-context";
-import { Business } from "@/schema";
+import { Business } from "@/types/business";
 import { ClerkProvider } from "@clerk/nextjs";
 import Footer from "../Footer";
 import Navbar from "../Navbar";

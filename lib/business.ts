@@ -1,4 +1,4 @@
-import { Business } from "@/schema";
+import { Business } from "@/types/business";
 import { unstable_cache } from "next/cache";
 import { supabase } from "./supabase";
 

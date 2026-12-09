@@ -1,7 +1,7 @@
 import { Providers } from "@/components/ui/providers";
 import { getBusiness } from "@/lib/business";
 import { cn, createTheme, generateCssVariables } from "@/lib/utils";
-import { GoogleFont } from "@/schema";
+import { GoogleFont } from "@/types/business";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../../globals.css";

@@ -1,6 +1,6 @@
 "use client";
 
-import { Business } from "@/schema";
+import { Business } from "@/types/business";
 import { createContext, useContext, useState } from "react";
 
 type BusinessContext = {

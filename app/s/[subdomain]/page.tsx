@@ -1,6 +1,6 @@
 import { ComponentRenderer } from "@/components/ComponentRenderer";
 import { getBusiness } from "@/lib/business";
-import { SiteLayoutSchema } from "@/schema";
+import { SiteLayoutSchema } from "@/types/layout";
 import { notFound } from "next/navigation";
 
 export default async function HomePage({
